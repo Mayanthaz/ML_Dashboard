@@ -6,17 +6,15 @@ export interface PredictionRequest {
 }
 
 export interface ProbabilityData {
-  "Very bad": number;
-  Bad: number;
-  Good: number;
-  "Very good": number;
+  "High Focus": number;
+  "Low Focus": number;
 }
 
 export interface PredictionResponse {
-  prediction: "Very bad" | "Bad" | "Good" | "Very good";
+  prediction: "High Focus" | "Low Focus";
   probabilities: ProbabilityData;
   sleep_score: number;
   lifestyle_score: number;
 }
 
-export type FocusLevel = "Very bad" | "Bad" | "Good" | "Very good";
+export type FocusLevel = "High Focus" | "Low Focus";

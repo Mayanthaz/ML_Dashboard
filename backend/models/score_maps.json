@@ -1,0 +1,22 @@
+{
+  "sleep_score_map": {
+    "Less than 5 hours": 20,
+    "5-6 hours": 45,
+    "6-7 hours": 70,
+    "7-8 hours": 90,
+    "More than 8 hours": 80
+  },
+  "quality_score_map": {
+    "Very bad": 20,
+    "Bad": 40,
+    "Good": 75,
+    "Very good": 95
+  },
+  "nutrition_score_map": {
+    "Junk food": 20,
+    "Bad nutrition": 40,
+    "Neutral nutrition": 60,
+    "Good nutrition": 80,
+    "Very good nutrition": 95
+  }
+}
